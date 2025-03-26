@@ -4,7 +4,7 @@ Simple program in C++ that allows accessing databases and querying data.
 
 # Deps
 
-Widgets Style - https://github.com/Jorgen-VikingGod/Qt-Frameless-Window-DarkStyle
+DarkStyle - https://github.com/Jorgen-VikingGod/Qt-Frameless-Window-DarkStyle
 
 # App usage
 
