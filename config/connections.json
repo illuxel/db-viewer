@@ -1,0 +1,14 @@
+[
+    {
+        "DatabaseDriver": "QSQLITE",
+        "FetchSchemas": "SELECT * FROM sqlite_master WHERE type='table'"
+    },
+    {
+        "DatabaseDriver": "QODBC",
+        "FetchSchemas": "select * from sys.databases WHERE name NOT IN ('master', 'tempdb', 'model', 'msdb')"
+    },
+    {
+        "DatabaseDriver": "QMYSQL",
+        "FetchSchemas": "SELECT DISTINCT SCHEMA_NAME AS `database` FROM information_schema.SCHEMATA WHERE  SCHEMA_NAME NOT IN ('information_schema', 'performance_schema', 'mysql')"
+    }
+]

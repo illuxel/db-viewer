@@ -1,0 +1,30 @@
+[
+    {
+        "DatabaseDriver": "QMYSQL",
+        "DatabaseName": "test1",
+        "Queries": [
+            {
+                "Name": "Select all",
+                "Data": "SELECT * FROM DB"
+            },
+            {
+                "Name": "Select all if",
+                "Data": "SELECT * FROM DB WHERE 1=1"
+            }
+        ]
+    },
+    {
+        "DatabaseDriver": "QSQLITE",
+        "DatabaseName": "test2",
+        "Queries": [
+            {
+                "Name": "Select all",
+                "Data": "SELECT * FROM DB"
+            },
+            {
+                "Name": "Select all if",
+                "Data": "SELECT * FROM DB WHERE 1=1"
+            }
+        ]
+    }
+]

@@ -5,6 +5,9 @@
 # git
 !*.md
 
+# Clang configs
+!.clang* 
+
 # C++
 !*.hpp
 !*.cpp
@@ -18,6 +21,11 @@
 # CMake
 !CMakeLists.txt
 !CMakePresets.json
+
+# DB viewer configs
+!drivers.json
+!queries.json
+!connections.json
 
 # Output
 /build/
